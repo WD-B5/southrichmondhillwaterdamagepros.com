@@ -1,0 +1,20 @@
+{
+ "name": "South Richmond Hill Water Damage Pros",
+ "short_name": "SRH Water Pros",
+ "icons": [
+  {
+   "src": "/icon-192.png",
+   "sizes": "192x192",
+   "type": "image/png"
+  },
+  {
+   "src": "/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png"
+  }
+ ],
+ "theme_color": "#0F1E3C",
+ "background_color": "#FFFDF5",
+ "display": "browser",
+ "start_url": "/"
+}
